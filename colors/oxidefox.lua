@@ -37,6 +37,12 @@ local palette = {
   sel1 = "#525253",
 }
 
+local git = {
+  add = "#3FB950",
+  change = "#D29922",
+  delete = "#F85149",
+}
+
 local syntax = {
   comment = palette.comment,
   conditional = palette.magenta,
@@ -199,3 +205,11 @@ hi('@tag', { fg = syntax.keyword })
 hi('@tag.builtin', { fg = palette.blue })
 hi('@tag.attribute', { fg = palette.blue, gui = 'italic' })
 hi('@tag.delimiter', { fg = palette.cyan })
+
+-- signs
+hi("GitSignsAdd", { fg = git.add })
+hi("GitSignsChange", { fg = git.change })
+hi("GitSignsDelete", { fg = git.delete })
+hi("GitSignsAddNr", { fg = git.add })
+hi("GitSignsChangeNr", { fg = git.change })
+hi("GitSignsDeleteNr", { fg = git.delete })
