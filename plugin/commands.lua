@@ -5,7 +5,7 @@ vim.api.nvim_create_user_command('PackUpdate', function () vim.pack.update() end
 
 -- Highlight yanked text
 vim.api.nvim_create_autocmd('TextYankPost', {
-  callback = function() vim.hl.on_yank() end,
+  callback = function() vim.hl.hl_op() end,
 })
 
 -- session options
